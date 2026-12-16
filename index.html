@@ -90,6 +90,8 @@ box-shadow:
 );
 
 }
+.book-banner{max-width:1400px;margin:0 auto;}
+.book-banner img{width:100%;height:auto;max-height:430px;object-fit:contain;}
 
 .book-banner img{
 
@@ -699,119 +701,14 @@ Begin Reading
 
 </section>
 
-<footer class="site-footer">
 
-<div class="footer-divider"></div>
 
-<div class="footer-content">
-
-<h2>
-
-The Rise of a Holy Family II
-
-</h2>
-
-<p class="footer-subtitle">
-
-A Revival That Breaks Every Label
-
-</p>
-
-<p class="footer-message">
-
-From one flame to a thousand fires, let Your glory fill the earth.
-
-</p>
-
-<nav class="footer-links">
-
-<a href="index.html">Home</a>
-
-<a href="contents.html">Contents</a>
-
-<a href="chapter1.html">Begin Reading</a>
-
-<a href="about.html">About Bradley</a>
-
-</nav>
-
-<hr class="support-divider">
-
-<h3 class="support-title">
-
-Support My Writing
-
-</h3>
-
-<p class="support-text">
-
-Every book, devotional, article, and study shared across these websites is freely available to read. Many hours of prayer, research, writing, editing, and website development go into creating and maintaining these resources.
-
-</p>
-
-<p class="support-text">
-
-Readers who have been encouraged, blessed, or helped through these writings and would like to support future projects may donate using the options below.
-
-</p>
-
-<div class="donation-buttons">
-
-<a
-href="https://cash.app/$brad1gabe"
-target="_blank"
-rel="noopener noreferrer"
-class="donate-btn">
-
-Cash App
-
-</a>
-
-<a
-href="https://paypal.me/brad1god"
-target="_blank"
-rel="noopener noreferrer"
-class="donate-btn">
-
-PayPal
-
-</a>
-
-</div>
-
-<p class="support-text">
-
-Your support helps make future books, devotionals, studies, ministry resources, website projects, and new writing possible.
-
-</p>
-
-<p class="support-text">
-
-Suggestions for future topics, future writing projects, and future ministry resources are always welcome.
-
-</p>
-
-<p class="support-text">
-
-Thank you for visiting, reading, sharing these resources with others, and being part of this journey.
-
-</p>
-
-<hr class="support-divider">
-
-<div class="footer-credit">
-
-Written by Bradley Hobbs
-
-<br><br>
-
-© 2026 Bradley Hobbs
-
-</div>
-
-</div>
-
-</footer>
-
+<div id="footer"></div>
+<script>
+fetch("footer.html", { cache: "no-store" })
+.then(response => { if (!response.ok) throw new Error("Footer unavailable"); return response.text(); })
+.then(html => { document.getElementById("footer").innerHTML = html; })
+.catch(() => { document.getElementById("footer").textContent = "Bradley Hobbs"; });
+</script>
 </body>
 </html>
