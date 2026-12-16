@@ -333,33 +333,14 @@ Next Chapter
 
 </section>
 
-<footer class="site-footer">
 
-<div class="footer-divider"></div>
 
-<div class="footer-content">
-
-<h2>
-
-The Rise of a Holy Family II
-
-</h2>
-
-<p class="footer-subtitle">
-
-A Revival That Breaks Every Label
-
-</p>
-
-<div class="footer-credit">
-
-Written by Bradley Hobbs
-
-</div>
-
-</div>
-
-</footer>
-
+<div id="footer"></div>
+<script>
+fetch("footer.html", { cache: "no-store" })
+.then(response => { if (!response.ok) throw new Error("Footer unavailable"); return response.text(); })
+.then(html => { document.getElementById("footer").innerHTML = html; })
+.catch(() => { document.getElementById("footer").textContent = "Bradley Hobbs"; });
+</script>
 </body>
 </html>
